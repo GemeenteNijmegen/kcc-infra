@@ -226,4 +226,7 @@ export const ItaSharedEnvironmentConfiguration =
   Logging__LogLevel__Microsoft_AspNetCore: 'Warning',
   // Serilog__MinimumLevel: 'Information',
 
+
+  PARTIJ_IDENTIFICATOR_TONEN: 'true',
+
 };
