@@ -1,7 +1,7 @@
-import { createAdditionalRegister } from './createAdditionalRegister';
-import { ENTERPRISE_SEARCH_ENGINE, ENTERPRISE_SEARCH_PRIVATE_API_KEY } from './globalEnvironmentConfiguration';
 import { AppParameter } from '../../constructs/AppParameter';
 import { Statics } from '../../Statics';
+import { createAdditionalRegister } from './createAdditionalRegister';
+import { ENTERPRISE_SEARCH_ENGINE, ENTERPRISE_SEARCH_PRIVATE_API_KEY } from './globalEnvironmentConfiguration';
 
 const openKlantBaseUrl = new AppParameter({
   type: 'ssm',
@@ -136,6 +136,8 @@ export const KissSharedEnvironmentConfiguration = {
     description: 'KISS config: URL for objecttype for afdelingen',
     path: `/${Statics.projectName}/kiss/afdelingen/objecttypen`,
   }),
+
+  USE_GROEPSMAILBOX_VERPLICHTING: 'true',
 
   // Groepen
   GROEPEN_BASE_URL: new AppParameter({
